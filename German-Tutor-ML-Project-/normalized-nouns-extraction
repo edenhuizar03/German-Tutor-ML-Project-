@@ -1,0 +1,241 @@
+from pathlib import Path
+import re
+import unicodedata
+import pandas as pd
+
+CARPETA = Path(__file__).parent
+SRCS = CARPETA / "Srcs"
+SALIDA = CARPETA / "Salida"
+SALIDA.mkdir(exist_ok=True)
+
+# AJUSTA el nombre del archivo de Wiktionary
+ARCHIVO_WIKT = SRCS / "german-nouns-WictionaryDE-original.csv"
+ARCHIVO_DK = SRCS / "german_vocab_a1_c2_deustsch-karten.csv"
+ARCHIVO_GOETHE = SRCS / "sustantivos_a1.csv"
+MAPA_GENERO = {"m": "der", "f": "die", "n": "das"}
+ORDEN = ["der", "die", "das"]
+NIVELES = ["A1", "A2", "B1", "B2", "C1", "C2"]
+
+
+# ---------- utilidades ----------
+def reparar(texto):
+    # Arregla UTF-8 leído como cp1252/latin-1 (Ã¼ -> ü)
+    if not isinstance(texto, str):
+        return texto
+    if any(m in texto for m in ("Ã", "â€", "Â")):
+        for enc in ("cp1252", "latin-1"):
+            try:
+                return texto.encode(enc).decode("utf-8")
+            except (UnicodeEncodeError, UnicodeDecodeError):
+                continue
+    return texto
+
+
+def normalizar(palabra):
+    if pd.isna(palabra):
+        return ""
+    p = unicodedata.normalize("NFC", str(palabra)).casefold()
+    for origen, destino in (("ä", "ae"), ("ö", "oe"), ("ü", "ue"), ("ß", "ss")):
+        p = p.replace(origen, destino)
+    return " ".join(p.split())
+
+
+def conjunto_articulos(texto):
+    if not isinstance(texto, str):
+        return set()
+    return set(re.findall(r"\b(der|die|das)\b", texto.lower()))
+
+
+def formato_articulos(conjunto):
+    return "/".join(a for a in ORDEN if a in conjunto)
+
+
+def unir(serie):
+    return "; ".join(
+        dict.fromkeys(
+            str(v).strip() for v in serie if pd.notna(v) and str(v).strip()
+        )
+    )
+
+
+def leer_tabla(ruta, columnas=None):
+    if not ruta.exists():
+        raise FileNotFoundError(f"No se encontró: {ruta}")
+    usecols = (lambda c: c in columnas) if columnas else None
+    if ruta.suffix.lower() in (".xlsx", ".xls"):
+        return pd.read_excel(ruta, dtype=str, usecols=usecols)
+    with open(ruta, encoding="utf-8-sig") as f:
+        sep = "\t" if "\t" in f.readline() else ","
+    return pd.read_csv(
+        ruta, sep=sep, dtype=str, encoding="utf-8-sig",
+        usecols=usecols, low_memory=False,
+    )
+
+
+# ---------- 1. Wiktionary ----------
+def limpiar_wiktionary():
+    cols = (
+        ["lemma", "pos"]
+        + ["genus"] + [f"genus {i}" for i in range(1, 5)]
+        + ["nominativ plural"] + [f"nominativ plural {i}" for i in range(1, 5)]
+    )
+    df = leer_tabla(ARCHIVO_WIKT, cols)
+    print(f"\n[Wiktionary] filas leídas: {len(df)}")
+    print("pos más comunes:\n", df["pos"].value_counts().head(8).to_string())
+
+    df["pos"] = df["pos"].fillna("").str.strip()
+    
+    EXCLUIR = {"Toponym", "Vorname", "Nachname", "Wortverbindung"}
+    partes = df["pos"].str.split(",").map(lambda p: {x.strip() for x in p})
+    df = df[partes.map(lambda p: "Substantiv" in p and not (p & EXCLUIR))].copy()
+    df["adj_decl"] = df["pos"].str.contains("adjektivische Deklination")
+        
+    print(f"Con pos == 'Substantiv': {len(df)}")
+
+    df["lemma"] = df["lemma"].map(reparar).str.strip()
+    df = df[df["lemma"].notna() & (df["lemma"] != "")]
+
+    cols_genus = [c for c in df.columns if c.startswith("genus")]
+    valores = pd.unique(df[cols_genus].values.ravel())
+    print("Valores distintos en genus*:", [v for v in valores if pd.notna(v)])
+
+    df["articulos"] = [
+        {MAPA_GENERO[g.strip().lower()] for g in fila
+         if isinstance(g, str) and g.strip().lower() in MAPA_GENERO}
+        for fila in df[cols_genus].itertuples(index=False)
+    ]
+
+    cols_plural = [c for c in df.columns if c.startswith("nominativ plural")]
+    df["plural"] = [
+        "; ".join(dict.fromkeys(
+            reparar(x).strip() for x in fila if isinstance(x, str) and x.strip()
+        ))
+        for fila in df[cols_plural].itertuples(index=False)
+    ]
+
+    sin_genero = df[df["articulos"].map(len) == 0]
+    sin_genero[["lemma", "plural"]].to_csv(
+        SALIDA / "wiktionary_sin_genero.csv", index=False, encoding="utf-8-sig"
+    )
+    print(f"Sin género (descartados): {len(sin_genero)}")
+    df = df[df["articulos"].map(len) > 0]
+
+    agrupado = df.groupby("lemma", as_index=False).agg(
+        articulos=("articulos", lambda s: set().union(*s)),
+        plural=("plural", lambda s: "; ".join(dict.fromkeys(p for p in s if p))),
+        adj_decl=("adj_decl", "max"),
+    )
+    agrupado["articulo"] = agrupado["articulos"].map(formato_articulos)
+    agrupado["ambiguo"] = agrupado["articulo"].str.contains("/")
+    agrupado["lema_norm"] = agrupado["lemma"].map(normalizar)
+    agrupado["colision_norm"] = agrupado.duplicated("lema_norm", keep=False)
+
+    print(f"Lemas únicos con género: {len(agrupado)}")
+    print(f"Ambiguos (más de un género): {int(agrupado['ambiguo'].sum())}")
+    print(f"Lemas que colisionan al normalizar: {int(agrupado['colision_norm'].sum())}")
+    return agrupado[["lemma", "lema_norm", "articulo", "ambiguo", "adj_decl","plural", "colision_norm"]]
+
+
+# ---------- 2. deutsch-karten ----------
+def limpiar_deutsch_karten():
+    cols = ["word", "article", "plural", "english", "pos", "level", "topic",
+            "goethe_freq_rank", "corpus_freq_rank", "example_de", "example_en"]
+    df = leer_tabla(ARCHIVO_DK, cols)
+    print(f"\n[deutsch-karten] filas leídas: {len(df)}")
+
+    for c in ("word", "article", "plural", "english", "topic", "example_de", "example_en"):
+        if c in df.columns:
+            df[c] = df[c].map(reparar)
+
+    df["art_set"] = df["article"].map(conjunto_articulos)
+    df = df[df["art_set"].map(len) > 0].copy()
+    print(f"Filas con artículo der/die/das: {len(df)}")
+    if "pos" in df.columns:
+        print("pos de esas filas:\n", df["pos"].value_counts().head(5).to_string())
+
+    df["lema_norm"] = df["word"].map(normalizar)
+    df = df[df["lema_norm"] != ""]
+    df["level"] = df["level"].fillna("").str.strip().str.upper()
+
+    def nivel_minimo(serie):
+        validos = [v for v in serie if v in NIVELES]
+        return min(validos, key=NIVELES.index) if validos else ""
+
+    aggs = {
+        "palabra_dk": ("word", unir),
+        "articulo_dk": ("art_set", lambda s: formato_articulos(set().union(*s))),
+        "english": ("english", unir),
+        "nivel_dk": ("level", nivel_minimo),
+    }
+    for origen, destino in (("plural", "plural_dk"), ("topic", "tema_dk"),
+                            ("goethe_freq_rank", "goethe_freq_rank"),
+                            ("corpus_freq_rank", "corpus_freq_rank")):
+        if origen in df.columns:
+            aggs[destino] = (origen, unir)
+
+    return df.groupby("lema_norm", as_index=False).agg(**aggs)
+
+
+# ---------- 3. Cruce ----------
+def hay_conflicto(fila):
+    fuentes = []
+    for c in ("articulo", "articulo_dk", "articulo_goethe"):
+        if c in fila.index and pd.notna(fila[c]):
+            s = conjunto_articulos(fila[c])
+            if s:
+                fuentes.append(s)
+    return len(fuentes) > 1 and not set.intersection(*fuentes)
+
+
+def main():
+    wikt = limpiar_wiktionary()
+    dk = limpiar_deutsch_karten()
+
+    lex = wikt.merge(dk, on="lema_norm", how="left", indicator=True)
+    lex["en_dk"] = lex["_merge"] == "both"
+    lex = lex.drop(columns="_merge")
+
+    goethe_norm = set()
+    if ARCHIVO_GOETHE.exists():
+        g = leer_tabla(ARCHIVO_GOETHE)
+        g["lema_norm"] = g["lema"].map(normalizar)
+        goethe_norm = set(g["lema_norm"])
+        g_agg = g.groupby("lema_norm", as_index=False).agg(
+            articulo_goethe=("articulo", lambda s: formato_articulos(
+                set().union(*[conjunto_articulos(x) for x in s])))
+        )
+        lex = lex.merge(g_agg, on="lema_norm", how="left")
+        lex["es_a1_goethe"] = lex["articulo_goethe"].notna()
+    else:
+        print("\n(No se encontró sustantivos_a1.csv; se omite la marca de Goethe)")
+        lex["es_a1_goethe"] = False
+
+    lex["conflicto"] = lex.apply(hay_conflicto, axis=1)
+
+    # ---- salidas ----
+    lex.to_csv(SALIDA / "lexicon.csv", index=False, encoding="utf-8-sig")
+    lex[lex["es_a1_goethe"]].to_csv(SALIDA / "test_a1_goethe.csv", index=False, encoding="utf-8-sig")
+    lex[lex["conflicto"]].to_csv(SALIDA / "conflictos_articulo.csv", index=False, encoding="utf-8-sig")
+    dk[~dk["lema_norm"].isin(wikt["lema_norm"])].to_csv(
+        SALIDA / "dk_sin_wiktionary.csv", index=False, encoding="utf-8-sig")
+    if goethe_norm:
+        faltan = sorted(goethe_norm - set(wikt["lema_norm"]))
+        pd.DataFrame({"lema_norm": faltan}).to_csv(
+            SALIDA / "goethe_sin_wiktionary.csv", index=False, encoding="utf-8-sig")
+
+    # ---- resumen ----
+    print("\n--- RESUMEN ---")
+    print(f"Lexicon (Wiktionary): {len(lex)} lemas")
+    print(f"Con traducción de deutsch-karten: {int(lex['en_dk'].sum())}")
+    print(f"En Goethe A1: {int(lex['es_a1_goethe'].sum())} de {len(goethe_norm)}")
+    print(f"Con conflicto de artículo: {int(lex['conflicto'].sum())}")
+    print(f"Salidas en: {SALIDA}")
+    print(f"Goethe A1 con traducción de deutsch-karten: "
+          f"{int((lex['es_a1_goethe'] & lex['en_dk']).sum())}")
+    print(f"deutsch-karten sin match en Wiktionary: "
+          f"{int((~dk['lema_norm'].isin(wikt['lema_norm'])).sum())} de {len(dk)}")
+
+
+
+if __name__ == "__main__":
+    main()

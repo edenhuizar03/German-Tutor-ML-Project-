@@ -1,0 +1,14 @@
+﻿lemma,lema_norm,articulo,ambiguo,adj_decl,plural,colision_norm,palabra_dk,articulo_dk,english,nivel_dk,plural_dk,tema_dk,goethe_freq_rank,corpus_freq_rank,en_dk,articulo_goethe,es_a1_goethe,conflicto
+Alter,alter,der/das,True,True,Alter,False,Alter,der,age,A1,Alter,,775,508,True,das,True,True
+Energiespeicher,energiespeicher,der,False,False,Energiespeicher,False,Energiespeicher,die,energy storage,C1,Energiespeicher,Gesellschaft & Umwelt,,,True,,False,True
+Erwachsene,erwachsene,die,False,True,,False,Erwachsene,die,"adult, grown-up",A1,,,2369,3855,True,der,True,True
+Geschwister,geschwister,das,False,False,Geschwister,False,,,,,,,,,False,die,True,True
+Groteske,groteske,die,False,False,Grotesken,False,Groteske,das,the grotesque,C2,Grotesken,Sprache & Literatur,,,True,,False,True
+Jugendliche,jugendliche,die,False,True,,False,Jugendliche,die,adolescent,A1,,,1324,9015,True,der,True,True
+Mass,mass,die,False,False,Mass; Massen,True,Maß,das,measure,B1,Maße,,1199,9432,True,,False,True
+Möbel,moebel,das,False,False,Möbel; Möbeln,False,Möbel,das,(piece of) furniture,A1,-,,3609,5067,True,die,True,True
+Quantencomputer,quantencomputer,der,False,False,Quantencomputer,False,Quantencomputer,die,quantum computing,C1,Quantencomputer,Technik & Medien,,,True,,False,True
+REST,rest,die,False,False,,True,Rest,der,"rest, remainder, balance",A2,Reste,,1071,786,True,,False,True
+Schild,schild,der/das,True,False,Schilde; Schilder,False,Schild,der,"sign, shield, tag",A1,Schilde,,3366,3311,True,das,True,True
+Teil,teil,der/das,True,False,Teile,False,Teil,das,part,A1,Teile,,198,576,True,der,True,True
+Verwandte,verwandte,die,False,True,,False,Verwandte,die,relative,A1,,,2849,6137,True,der,True,True

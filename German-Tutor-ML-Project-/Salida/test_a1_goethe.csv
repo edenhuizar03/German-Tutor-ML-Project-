@@ -1,0 +1,325 @@
+﻿lemma,lema_norm,articulo,ambiguo,adj_decl,plural,colision_norm,palabra_dk,articulo_dk,english,nivel_dk,plural_dk,tema_dk,goethe_freq_rank,corpus_freq_rank,en_dk,articulo_goethe,es_a1_goethe,conflicto
+Abfahrt,abfahrt,die,False,False,Abfahrten,False,Abfahrt,die,departure,A1,Abfahrten,,4417,9905,True,die,True,False
+Abflug,abflug,der,False,False,Abflüge,False,,,,,,,,,False,der,True,False
+Absender,absender,der,False,False,Absender,False,,,,,,,,,False,der,True,False
+Adresse,adresse,die,False,False,Adressen,False,Adresse,die,address,A1,Adressen,,2739,1450,True,die,True,False
+Alter,alter,der/das,True,True,Alter,False,Alter,der,age,A1,Alter,,775,508,True,das,True,True
+Anfang,anfang,der,False,False,Anfänge,False,Anfang,der,beginning,A1,Anfänge,,427,1002,True,der,True,False
+Angebot,angebot,das,False,False,Angebote,False,Angebot,das,"offer, supply",A1,Angebote,,719,1511,True,das,True,False
+Ankunft,ankunft,die,False,False,Ankünfte,False,Ankunft,die,arrival,A1,Ankünfte,,3582,3947,True,die,True,False
+Anmeldung,anmeldung,die,False,False,Anmeldungen,False,,,,,,,,,False,die,True,False
+Anrede,anrede,die,False,False,Anreden,False,,,,,,,,,False,die,True,False
+Anruf,anruf,der,False,False,Anrufe,False,Anruf,der,call,A1,Anrufe,,3501,1205,True,der,True,False
+Ansage,ansage,die,False,False,Ansagen,False,,,,,,,,,False,die,True,False
+Anschluss,anschluss,der,False,False,Anschlüsse,False,Anschluss,der,connection,A1,Anschlüsse,,2972,9133,True,der,True,False
+Antwort,antwort,die,False,False,Antworten,False,Antwort,die,"answer, reply",A1,Antworten,,522,942,True,die,True,False
+Anzeige,anzeige,die,False,False,Anzeigen,False,Anzeige,die,"display, advertisement",A1,Anzeigen,,3347,3496,True,die,True,False
+Apartment,apartment,das,False,False,Apartments,False,,,,,,,,,False,das,True,False
+Apfel,apfel,der,False,False,Äpfel,False,Apfel,der,apple,A1,Äpfel,,3490,5228,True,der,True,False
+Appetit,appetit,der,False,False,,False,,,,,,,,,False,der,True,False
+Arbeit,arbeit,die,False,False,Arbeiten,False,Arbeit,die,work,A1,Arbeiten,,208,296,True,die,True,False
+Arbeitsplatz,arbeitsplatz,der,False,False,Arbeitsplätze,False,Arbeitsplatz,der,"workplace, job",A1,Arbeitsplätze,,1671,8782,True,der,True,False
+Arm,arm,der,False,False,Arme,False,Arm,der,arm,A1,Arme,,527,1034,True,der,True,False
+Arzt,arzt,der,False,False,Ärzte,False,Arzt,der,"physician, doctor",A1,Ärzte,,622,729,True,der,True,False
+Aufgabe,aufgabe,die,False,False,Aufgaben,False,Aufgabe,die,"task, assignment, job",A1,Aufgaben,,256,1414,True,die,True,False
+Aufzug,aufzug,der,False,False,Aufzüge,False,,,,,,,,,False,der,True,False
+Auge,auge,das,False,False,Augen,False,Auge,das,eye,A1,Augen,,222,968,True,das,True,False
+Ausflug,ausflug,der,False,False,Ausflüge,False,Ausflug,der,"excursion, trip",A1,Ausflüge,,4014,4366,True,der,True,False
+Ausgang,ausgang,der,False,False,Ausgänge,False,Ausgang,der,"exit, outcome, starting point",A1,Ausgänge,,3219,4041,True,der,True,False
+Auskunft,auskunft,die,False,False,Auskünfte,False,Auskunft,die,information,A1,Auskünfte,,3444,10537,True,die,True,False
+Ausland,ausland,das,False,False,,False,Ausland,das,foreign countries,A1,—,,1382,4989,True,das,True,False
+Ausländer,auslaender,der,False,False,Ausländer,False,Ausländer,der,foreigner,A1,Ausländer,,2711,7531,True,der,True,False
+Aussage,aussage,die,False,False,Aussagen,False,Aussage,die,statement,A1,Aussagen,,577,2148,True,die,True,False
+Ausweis,ausweis,der,False,False,Ausweise,False,,,,,,,,,False,der,True,False
+Auto,auto,das,False,False,Autos,False,Auto,das,"automobile, car",A1,Autos,,361,402,True,das,True,False
+Autobahn,autobahn,die,False,False,Autobahnen,False,Autobahn,die,"expressway, motorway",A1,Autobahnen,,2966,8243,True,die,True,False
+Automat,automat,der,False,False,Automaten,False,,,,,,,,,False,der,True,False
+Baby,baby,das,False,False,Babys,False,Baby,das,baby,A1,Babys,,2297,371,True,das,True,False
+Bad,bad,das,False,False,Bäder,False,Bad,das,"bath, bathroom, spa",A1,Bäder,,1637,1828,True,das,True,False
+Bahn,bahn,die,False,False,Bahnen,False,Bahn,die,"train, railway, way",A1,Bahnen,,1415,4898,True,die,True,False
+Bahnhof,bahnhof,der,False,False,Bahnhöfe,False,Bahnhof,der,(railway) station,A1,Bahnhöfe,,2027,3751,True,der,True,False
+Bahnsteig,bahnsteig,der,False,False,Bahnsteige,False,,,,,,,,,False,der,True,False
+Balkon,balkon,der,False,False,Balkons; Balkone,False,Balkon,der,balcony,A1,Balkons,,4026,7317,True,der,True,False
+Banane,banane,die,False,False,Bananen,False,,,,,,,,,False,die,True,False
+Bank,bank,die,False,False,Bänke; Banken,False,Bank,die,"bank, bench",A1,Bänke,,543,1229,True,die,True,False
+Bauch,bauch,der,False,False,Bäuche,False,Bauch,der,belly,A1,Bäuche,,2147,2384,True,der,True,False
+Baum,baum,der,False,False,Bäume,False,Baum,der,tree,A1,Bäume,,1013,1741,True,der,True,False
+Bein,bein,das,False,False,Beine,False,Bein,das,leg,A1,Beine,,884,1627,True,das,True,False
+Beispiel,beispiel,das,False,False,Beispiele,False,Beispiel,das,example,A1,Beispiele,,94,1095,True,das,True,False
+Bekannte,bekannte,die,False,True,,False,,,,,,,,,False,der/die,True,False
+Beruf,beruf,der,False,False,Berufe,False,Beruf,der,"occupation, job, profession",A1,Berufe,,1036,2437,True,der,True,False
+Bett,bett,das,False,False,Betten,False,Bett,das,bed,A1,Betten,,659,554,True,das,True,False
+Bier,bier,das,False,False,Biere,False,Bier,das,beer,A1,Biere,,1213,1014,True,das,True,False
+Bild,bild,das,False,False,Bilder,False,Bild,das,picture,A1,Bilder,,253,957,True,das,True,False
+Birne,birne,die,False,False,Birnen,False,,,,,,,,,False,die,True,False
+Bitte,bitte,die,False,False,Bitten,False,Bitte,die,request,A1,Bitten,,4125,88,True,die,True,False
+Bleistift,bleistift,der,False,False,Bleistifte,False,,,,,,,,,False,der,True,False
+Blick,blick,der,False,False,Blicke,False,Blick,der,"look, view, glance",A1,Blicke,,306,1275,True,der,True,False
+Blume,blume,die,False,False,Blumen,False,Blume,die,flower,A1,Blumen,,2463,4646,True,die,True,False
+Bogen,bogen,der,False,False,Bogen; Bögen,False,Bogen,der,"bow, arc, sheet",A1,-,,3446,6494,True,der,True,False
+Brief,brief,der,False,False,Briefe,False,Brief,der,letter,A1,Briefe,,838,1087,True,der,True,False
+Briefmarke,briefmarke,die,False,False,Briefmarken,False,,,,,,,,,False,die,True,False
+Brot,brot,das,False,False,Brote,False,Brot,das,bread,A1,Brote,,2095,2535,True,das,True,False
+Bruder,bruder,der,False,False,Brüder,False,Bruder,der,brother,A1,Brüder,,730,341,True,der,True,False
+Brötchen,broetchen,das,False,False,Brötchen,False,,,,,,,,,False,das,True,False
+Buch,buch,das,False,False,Bücher,False,Buch,das,book,A1,Bücher,,300,723,True,das,True,False
+Buchstabe,buchstabe,der,False,False,Buchstaben,False,Buchstabe,der,letter,A1,Buchstaben,,2905,17588,True,der,True,False
+Bus,bus,der/die,True,False,Busse; Buses,False,Bus,der,bus,A1,Busse,,1562,1605,True,der,True,False
+Butter,butter,der/die/das,True,False,Butters,False,Butter,die,butter,A1,—,,4960,4847,True,die,True,False
+Bäckerei,baeckerei,die,False,False,Bäckereien,False,,,,,,,,,False,die,True,False
+CD,cd,die,False,False,CDs,False,CD,die,CD,A1,CDs,,3408,9288,True,die,True,False
+Café,café,das,False,False,Cafés,False,Café,das,"coffeehouse, coffee shop",A1,Cafés,,2492,4470,True,das,True,False
+Chef,chef,der,False,False,Chefs,False,Chef,der,"head, leader, boss",A1,Chefs,,975,1036,True,der,True,False
+Computer,computer,der,False,False,Computer,False,Computer,der,computer,A1,Computer,,1252,1231,True,der,True,False
+Dame,dame,die,False,False,Damen,False,Dame,die,lady,A1,Damen,,702,1051,True,die,True,False
+Dank,dank,der,False,False,,False,Dank,der,gratefulness,A1,—,,597,346,True,der,True,False
+Datum,datum,das,False,False,Daten,False,Datum,das,date,A1,Daten,,3203,5267,True,das,True,False
+Disco,disco,die,False,False,Discos,False,,,,,,,,,False,die,True,False
+Doktor,doktor,der,False,False,Doktoren; Doktores,False,Doktor,der,doctor,A1,,,240,670,True,der,True,False
+Doppelzimmer,doppelzimmer,das,False,False,Doppelzimmer,False,,,,,,,,,False,das,True,False
+Dorf,dorf,das,False,False,Dörfer,False,Dorf,das,village,A1,Dörfer,,959,1531,True,das,True,False
+Drucker,drucker,der,False,False,Drucker,False,,,,,,,,,False,der,True,False
+Durchsage,durchsage,die,False,False,Durchsagen,False,,,,,,,,,False,die,True,False
+Durst,durst,der,False,False,,False,,,,,,,,,False,der,True,False
+Dusche,dusche,die,False,False,Duschen,False,Dusche,die,shower,A1,Duschen,,4570,3226,True,die,True,False
+E-Mail,e-mail,die/das,True,False,E-Mails,False,E-Mail,die,e-mail,A1,E-Mails,,2172,5072,True,die,True,False
+Ecke,ecke,die,False,False,Ecken,False,Ecke,die,corner,A1,Ecken,,1376,1655,True,die,True,False
+Ehefrau,ehefrau,die,False,False,Ehefrauen,False,Ehefrau,die,wife,A1,Ehefrauen,,4734,3712,True,die,True,False
+Ehemann,ehemann,der,False,False,Ehemänner,False,Ehemann,der,husband,A1,Ehemänner,,4762,1434,True,der,True,False
+Ei,ei,das,False,False,Eier,False,Ei,das,egg,A1,Eier,,1999,2892,True,das,True,False
+Eingang,eingang,der,False,False,Eingänge,False,Eingang,der,entrance,A1,Eingänge,,2504,4420,True,der,True,False
+Einladung,einladung,die,False,False,Einladungen,False,Einladung,die,invitation,A1,Einladungen,,2863,2754,True,die,True,False
+Eintritt,eintritt,der,False,False,Eintritte,False,Eintritt,der,"entry, admission",A1,Eintritte,,4102,7686,True,der,True,False
+Einzelzimmer,einzelzimmer,das,False,False,Einzelzimmer,False,,,,,,,,,False,das,True,False
+Empfänger,empfaenger,der,False,False,Empfänger,False,Empfänger,der,recipient,A1,Empfänger,,3280,11979,True,der,True,False
+Ende,ende,das,False,False,Enden,False,Ende,das,end,A1,Enden,,183,386,True,das,True,False
+Entschuldigung,entschuldigung,die,False,False,Entschuldigungen,False,Entschuldigung,die,"apology, excuse",A1,Entschuldigungen,,2327,560,True,die,True,False
+Ergebnis,ergebnis,das,False,False,Ergebnisse,False,Ergebnis,das,result,A1,Ergebnisse,,386,3499,True,das,True,False
+Erwachsene,erwachsene,die,False,True,,False,Erwachsene,die,"adult, grown-up",A1,,,2369,3855,True,der,True,True
+Essen,essen,das,False,False,Essen,False,,,,,,,,,False,das,True,False
+Fahrer,fahrer,der,False,False,Fahrer,False,Fahrer,der,driver,A1,Fahrer,,1554,2183,True,der,True,False
+Fahrkarte,fahrkarte,die,False,False,Fahrkarten,False,,,,,,,,,False,die,True,False
+Fahrrad,fahrrad,das,False,False,Fahrräder,False,Fahrrad,das,bicycle,A1,Fahrräder,,2138,3640,True,das,True,False
+Familie,familie,die,False,False,Familien,False,Familie,die,family,A1,Familien,,329,303,True,die,True,False
+Familienname,familienname,der,False,False,Familiennamen,False,,,,,,,,,False,der,True,False
+Familienstand,familienstand,der,False,False,,False,,,,,,,,,False,der,True,False
+Farbe,farbe,die,False,False,Farben,False,Farbe,die,color,A1,Farben,,1079,1874,True,die,True,False
+Fax,fax,der/das,True,False,Faxe,False,,,,,,,,,False,das,True,False
+Fehler,fehler,der,False,False,Fehler,False,Fehler,der,"mistake, error",A1,Fehler,,861,643,True,der,True,False
+Feuer,feuer,das,False,False,Feuer,False,Feuer,das,fire,A1,Feuer,,1576,694,True,das,True,False
+Fieber,fieber,das,False,False,Fieber,False,Fieber,das,fever,A1,Fieber,,4774,3237,True,das,True,False
+Film,film,der,False,False,Filme,False,Film,der,"film, movie",A1,Filme,,505,674,True,der,True,False
+Firma,firma,die,False,False,Firmen,False,Firma,die,"firm, company",A1,Firmen,,686,1148,True,die,True,False
+Fisch,fisch,der,False,False,Fische,False,Fisch,der,fish,A1,Fische,,1959,1863,True,der,True,False
+Flasche,flasche,die,False,False,Flaschen,False,Flasche,die,bottle,A1,Flaschen,,1602,1618,True,die,True,False
+Fleisch,fleisch,das,False,False,,False,Fleisch,das,"meat, flesh",A1,—,,1790,1582,True,das,True,False
+Flughafen,flughafen,der,False,False,Flughäfen,False,Flughafen,der,airport,A1,Flughäfen,,1528,2171,True,der,True,False
+Flugzeug,flugzeug,das,False,False,Flugzeuge,False,Flugzeug,das,airplane,A1,Flugzeuge,,1776,1300,True,das,True,False
+Formular,formular,das,False,False,Formulare,False,,,,,,,,,False,das,True,False
+Foto,foto,der/die/das,True,False,Fotos,False,Foto,das,photograph,A1,Fotos,,633,1064,True,das,True,False
+Frage,frage,die,False,False,Fragen,False,Frage,die,question,A1,Fragen,,157,356,True,die,True,False
+Frau,frau,die,False,False,Frauen,False,Frau,die,"woman, wife, Mrs.",A1,Frauen,,99,153,True,die,True,False
+Freizeit,freizeit,die,False,False,Freizeiten,False,Freizeit,die,spare time,A1,Freizeiten,,2594,7185,True,die,True,False
+Freund,freund,der,False,False,Freunde,False,Freund,der,friend,A1,Freunde,,273,260,True,der,True,False
+Frühstück,fruehstueck,das,False,False,Frühstücke,False,Frühstück,das,breakfast,A1,Frühstücke,,2600,1633,True,das,True,False
+Fuß,fuss,der,False,False,Füße,False,Fuß,der,foot,A1,Füße,,573,1239,True,der,True,False
+Fußball,fussball,der,False,False,Fußbälle,False,Fußball,der,"soccer, soccer ball",A1,Fußbälle,,1277,4872,True,der,True,False
+Führung,fuehrung,die,False,False,Führungen,False,Führung,die,"management, command, leadership",A1,Führungen,,1691,3559,True,die,True,False
+Garten,garten,der,False,False,Gärten,False,Garten,der,garden,A1,Gärten,,1158,1878,True,der,True,False
+Gast,gast,der,False,False,Gäste; Gasten,False,Gast,der,guest,A1,Gäste,,576,2136,True,der,True,False
+Geburtsjahr,geburtsjahr,das,False,False,Geburtsjahre,False,,,,,,,,,False,das,True,False
+Geburtsort,geburtsort,der,False,False,Geburtsorte,False,,,,,,,,,False,der,True,False
+Geburtstag,geburtstag,der,False,False,Geburtstage,False,Geburtstag,der,birthday,A1,Geburtstage,,1779,1192,True,der,True,False
+Geld,geld,das,False,False,Gelder,False,Geld,das,money,A1,Gelder,,235,193,True,das,True,False
+Gemüse,gemuese,das,False,False,Gemüse,False,Gemüse,das,vegetables,A1,Gemüse,,3650,4861,True,das,True,False
+Gepäck,gepaeck,das,False,False,,False,Gepäck,das,luggage,A1,Gepäcke,,3771,3448,True,das,True,False
+Geschenk,geschenk,das,False,False,Geschenke,False,Geschenk,das,"gift, present",A1,Geschenke,,2595,1125,True,das,True,False
+Geschwister,geschwister,das,False,False,Geschwister,False,,,,,,,,,False,die,True,True
+Geschäft,geschaeft,das,False,False,Geschäfte,False,Geschäft,das,"business, shop",A1,Geschäfte,,765,878,True,das,True,False
+Gespräch,gespraech,das,False,False,Gespräche,False,Gespräch,das,conversation,A1,Gespräche,,517,1593,True,das,True,False
+Getränk,getraenk,das,False,False,Getränke,False,Getränk,das,"drink, beverage",A1,Getränke,,3686,9355,True,das,True,False
+Gewicht,gewicht,das,False,False,Gewichte,False,Gewicht,das,weight,A1,Gewichte,,1940,3742,True,das,True,False
+Glas,glas,das,False,False,Gläser; Glasen,False,Glas,das,glass,A1,Gläser,,885,1389,True,das,True,False
+Gleis,gleis,das,False,False,Gleise,False,,,,,,,,,False,das,True,False
+Glück,glueck,das,False,False,,False,Glück,das,"luck, fortune",A1,—,,641,380,True,das,True,False
+Glückwunsch,glueckwunsch,der,False,False,Glückwünsche,False,,,,,,,,,False,der,True,False
+Großmutter,grossmutter,die,False,False,Großmütter,False,Großmutter,die,grandmother,A1,Großmütter,,3104,1971,True,die,True,False
+Großvater,grossvater,der,False,False,Großväter,False,Großvater,der,grandfather,A1,Großväter,,3166,1780,True,der,True,False
+Gruppe,gruppe,die,False,False,Gruppen,False,Gruppe,die,group,A1,Gruppen,,369,1471,True,die,True,False
+Gruß,gruss,der,False,False,Grüße,False,Gruß,der,greeting,A1,Grüße,,4722,8851,True,der,True,False
+Größe,groesse,die,False,False,Größen,False,Größe,die,"size, height",A1,Größen,,727,2257,True,die,True,False
+Haar,haar,das,False,False,Haare,False,Haar,das,hair,A1,Haare,,748,1702,True,das,True,False
+Halbpension,halbpension,die,False,False,,False,,,,,,,,,False,die,True,False
+Halle,halle,die,False,False,Hallen,False,Halle,die,hall,A1,Hallen,,2237,6214,True,die,True,False
+Haltestelle,haltestelle,die,False,False,Haltestellen,False,,,,,,,,,False,die,True,False
+Hand,hand,die,False,False,Hände,False,Hand,die,hand,A1,Hände,,180,463,True,die,True,False
+Handy,handy,das,False,False,Handys,False,Handy,das,mobile phone,A1,Handys,,1693,899,True,das,True,False
+Haus,haus,das,False,False,Häuser,False,Haus,das,house,A1,Häuser,,147,255,True,das,True,False
+Hausaufgabe,hausaufgabe,die,False,False,Hausaufgaben,False,,,,,,,,,False,die,True,False
+Hausfrau,hausfrau,die,False,False,Hausfrauen,False,,,,,,,,,False,die,True,False
+Hausmann,hausmann,der,False,False,Hausmänner,False,,,,,,,,,False,der,True,False
+Heimat,heimat,die,False,False,Heimaten,False,Heimat,die,"home, homeland",A1,Heimaten,,1305,2841,True,die,True,False
+Herd,herd,der,False,False,Herde,False,,,,,,,,,False,der,True,False
+Herr,herr,der,False,False,Herren,False,Herr,der,Mr.,A1,Herren,,154,300,True,der,True,False
+Hilfe,hilfe,die,False,False,Hilfen,False,Hilfe,die,help,A1,Hilfen,,481,323,True,die,True,False
+Hobby,hobby,das,False,False,Hobbys,False,Hobby,das,hobby,A1,Hobbys,,3608,6515,True,das,True,False
+Hochzeit,hochzeit,die,False,False,Hochzeiten,False,Hochzeit,die,wedding,A1,Hochzeiten,,3281,1028,True,die,True,False
+Hotel,hotel,das,False,False,Hotels,False,Hotel,das,hotel,A1,Hotels,,772,937,True,das,True,False
+Hund,hund,der,False,False,Hunde,False,Hund,der,dog,A1,Hunde,,825,676,True,der,True,False
+Hunger,hunger,der,False,False,,False,Hunger,der,hunger,A1,—,,2097,1132,True,der,True,False
+Hähnchen,haehnchen,das,False,False,Hähnchen,False,,,,,,,,,False,das,True,False
+Information,information,die,False,False,Informationen,False,Information,die,information,A1,Informationen,,465,2770,True,die,True,False
+Internet,internet,das,False,False,,False,Internet,das,internet,A1,—,,805,2803,True,das,True,False
+Jacke,jacke,die,False,False,Jacken,False,Jacke,die,jacket,A1,Jacken,,3287,2450,True,die,True,False
+Job,job,der,False,False,Jobs,False,Job,der,job,A1,Jobs,,1115,451,True,der,True,False
+Jugendliche,jugendliche,die,False,True,,False,Jugendliche,die,adolescent,A1,,,1324,9015,True,der,True,True
+Junge,junge,der,False,False,Jungen; Jungs; Jungens,False,Junge,der,boy,A1,Jungen,,548,292,True,der,True,False
+Kaffee,kaffee,der/das,True,False,Kaffees,False,Kaffee,der,coffee,A1,Kaffees,,1299,706,True,der,True,False
+Karte,karte,die,False,False,Karten,False,Karte,die,"card, ticket, menu",A1,Karten,,1474,1208,True,die,True,False
+Kartoffel,kartoffel,die,False,False,Kartoffeln,False,Kartoffel,die,potato,A1,Kartoffeln,,3837,14091,True,die,True,False
+Kasse,kasse,die,False,False,Kassen,False,Kasse,die,"cash register, checkout",A1,Kassen,,2852,5006,True,die,True,False
+Kind,kind,das,False,False,Kinder,False,Kind,das,child,A1,Kinder,,133,336,True,das,True,False
+Kindergarten,kindergarten,der,False,False,Kindergärten,False,Kindergarten,der,"nursery school, kindergarten",A1,Kindergärten,,3371,8629,True,der,True,False
+Kino,kino,das,False,False,Kinos,False,Kino,das,"cinema, movie theater",A1,Kinos,,2020,2305,True,das,True,False
+Kiosk,kiosk,der,False,False,Kioske,False,,,,,,,,,False,der,True,False
+Klasse,klasse,die,False,False,Klassen,False,Klasse,die,"class, classroom, grade",A1,Klassen,,961,815,True,die,True,False
+Kleidung,kleidung,die,False,False,Kleidungen,False,Kleidung,die,clothes,A1,Kleidungen,,2820,2528,True,die,True,False
+Koffer,koffer,der,False,False,Koffer,False,Koffer,der,suitcase,A1,Koffer,,2387,1884,True,der,True,False
+Kollege,kollege,der,False,False,Kollegen,False,Kollege,der,colleague,A1,Kollegen,,440,3654,True,der,True,False
+Konto,konto,das,False,False,Konten; Kontos; Konti,False,Konto,das,account,A1,Kontoen,,3362,3659,True,das,True,False
+Kopf,kopf,der,False,False,Köpfe,False,Kopf,der,head,A1,Köpfe,,250,375,True,der,True,False
+Kuchen,kuchen,der,False,False,Kuchen,False,Kuchen,der,cake,A1,Kuchen,,4381,1868,True,der,True,False
+Kugelschreiber,kugelschreiber,der,False,False,Kugelschreiber,False,,,,,,,,,False,der,True,False
+Kunde,kunde,der/die,True,False,Kunden,False,Kunde,der,"customer, client",A1,Kunden,,519,3959,True,der,True,False
+Kurs,kurs,der,False,False,Kurse,False,Kurs,der,"course, exchange rate",A1,Kurse,,1549,1886,True,der,True,False
+Küche,kueche,die,False,False,Küchen,False,Küche,die,"kitchen, cuisine",A1,Küchen,,1041,1341,True,die,True,False
+Kühlschrank,kuehlschrank,der,False,False,Kühlschränke,False,Kühlschrank,der,fridge,A1,Kühlschränke,,3814,3320,True,der,True,False
+Laden,laden,der/das,True,False,Läden; Laden,False,Laden,der,shop,A1,—,,1675,868,True,der,True,False
+Land,land,das,False,False,Länder; Lande,False,Land,das,"land, country, state",A1,Länder,,134,512,True,das,True,False
+Leben,leben,das,False,False,Leben,False,,,,,,,,,False,das,True,False
+Lehrer,lehrer,der,False,False,Lehrer,False,Lehrer,der,teacher,A1,Lehrer,,695,1745,True,der,True,False
+Licht,licht,das,False,False,Lichter; Lichte,False,Licht,das,light,A1,Lichter,,436,770,True,das,True,False
+Lied,lied,das,False,False,Lieder,False,Lied,das,song,A1,Lieder,,1733,1518,True,das,True,False
+Lkw,lkw,der,False,False,Lkw; Lkws,False,,,,,,,,,False,der,True,False
+Lokal,lokal,das,False,False,Lokale,False,Lokal,das,"pub, bar",A1,Lokale,,3986,6430,True,das,True,False
+Lösung,loesung,die,False,False,Lösungen,False,Lösung,die,solution,A1,Lösungen,,317,1668,True,die,True,False
+Mann,mann,der,False,False,Männer; Mannen,False,Mann,der,man,A1,Männer,,121,102,True,der,True,False
+Maschine,maschine,die,False,False,Maschinen,False,Maschine,die,machine,A1,Maschinen,,1237,1625,True,die,True,False
+Meer,meer,das,False,False,Meere,False,Meer,das,"sea, ocean",A1,Meere,,852,1622,True,das,True,False
+Mensch,mensch,der/das,True,False,Menschen; Menscher,False,Mensch,der,human being,A1,Menschen,,90,578,True,der,True,False
+Miete,miete,die,False,False,Mieten,False,Miete,die,rent,A1,Mieten,,3488,3143,True,die,True,False
+Milch,milch,die,False,False,Milche; Milchen,False,Milch,die,milk,A1,Milche,,2276,2028,True,die,True,False
+Mitte,mitte,die,False,False,Mitten,False,Mitte,die,middle,A1,Mitten,,711,2480,True,die,True,False
+Moment,moment,der/das,True,False,Momente,False,Moment,der,moment,A1,Momente,,358,291,True,der,True,False
+Mund,mund,der/die,True,False,Münder,False,Mund,der,mouth,A1,Münder,,856,854,True,der,True,False
+Mutter,mutter,die,False,False,Mütter; Muttern,False,Mutter,die,mother,A1,Mütter,,218,197,True,die,True,False
+Mädchen,maedchen,das,False,False,Mädchen,False,Mädchen,das,girl,A1,-,,602,251,True,das,True,False
+Möbel,moebel,das,False,False,Möbel; Möbeln,False,Möbel,das,(piece of) furniture,A1,-,,3609,5067,True,die,True,True
+Name,name,der,False,False,Namen,False,Name,der,name,A1,Namen,,255,440,True,der,True,False
+Nummer,nummer,die,False,False,Nummern,False,Nummer,die,number,A1,Nummern,,806,621,True,die,True,False
+Obst,obst,das,False,False,,False,Obst,das,fruit,A1,—,,4980,7235,True,das,True,False
+Oma,oma,die,False,False,Omas,False,Oma,die,grandma,A1,Omas,,2175,1662,True,die,True,False
+Opa,opa,der,False,False,Opas,False,Opa,der,grandpa,A1,Opas,,2776,2021,True,der,True,False
+Ordnung,ordnung,die,False,False,Ordnungen,False,Ordnung,die,"order, tidiness",A1,Ordnungen,,797,240,True,die,True,False
+Ort,ort,der/das,True,False,Orte; Örter; Örter,False,Ort,der,"place, town, location",A1,Örter,,341,528,True,der,True,False
+Papier,papier,das,False,False,Papiere,False,Papier,das,paper,A1,Papiere,,1163,2647,True,das,True,False
+Partner,partner,der,False,False,Partner,False,Partner,der,partner,A1,Partner,,1172,1016,True,der,True,False
+Partnerin,partnerin,die,False,False,Partnerinnen,False,,,,,,,,,False,die,True,False
+Party,party,die,False,False,Partys,False,Party,die,party,A1,Partys,,2809,743,True,die,True,False
+Pass,pass,der,False,False,Pässe,False,Pass,der,"pass, passport",A1,Pässe,,2549,648,True,der,True,False
+Pause,pause,die,False,False,Pausen,False,Pause,die,"pause, break",A1,Pausen,,1441,1670,True,die,True,False
+Plan,plan,der,False,False,Pläne,False,Plan,der,plan,A1,Pläne,,954,637,True,der,True,False
+Platz,platz,der,False,False,Plätze,False,Platz,der,"place, room, square",A1,Plätze,,326,614,True,der,True,False
+Polizei,polizei,die,False,False,Polizeien,False,Polizei,die,police,A1,Polizeien,,550,406,True,die,True,False
+Post,post,der/die,True,False,Posten; Posts,False,Post,die,"mail, post office",A1,Posten,,1926,2200,True,die,True,False
+Postleitzahl,postleitzahl,die,False,False,Postleitzahlen,False,,,,,,,,,False,die,True,False
+Praktikum,praktikum,das,False,False,Praktika,False,Praktikum,das,internship,A1,Praktika,,3441,11296,True,das,True,False
+Praxis,praxis,die,False,False,Praxen; Praktiken,False,Praxis,die,"practice, doctor’s office",A1,Praxisen,,1457,4662,True,die,True,False
+Preis,preis,der,False,False,Preise,False,Preis,der,"price, prize",A1,Preise,,334,1141,True,der,True,False
+Problem,problem,das,False,False,Probleme,False,Problem,das,problem,A1,Probleme,,210,310,True,das,True,False
+Prospekt,prospekt,der/das,True,False,Prospekte,False,,,,,,,,,False,der,True,False
+Prüfung,pruefung,die,False,False,Prüfungen,False,Prüfung,die,"examination, test, exam",A1,Prüfungen,,1827,3706,True,die,True,False
+Raum,raum,der,False,False,Räume,False,Raum,der,"room, space",A1,Räume,,403,1062,True,der,True,False
+Rechnung,rechnung,die,False,False,Rechnungen,False,Rechnung,die,"bill, calculation, invoice",A1,Rechnungen,,1856,2275,True,die,True,False
+Regen,regen,der,False,False,Regen,False,Regen,der,rain,A1,Regen,,1957,2163,True,der,True,False
+Reis,reis,der/das,True,False,Reise; Reiser,False,,,,,,,,,False,der,True,False
+Reise,reise,die,False,False,Reisen,False,Reise,die,"journey, trip",A1,Reisen,,734,1049,True,die,True,False
+Reisebüro,reisebuero,das,False,False,Reisebüros,False,,,,,,,,,False,das,True,False
+Reiseführer,reisefuehrer,der,False,False,Reiseführer,False,,,,,,,,,False,der,True,False
+Reparatur,reparatur,die,False,False,Reparaturen,False,,,,,,,,,False,die,True,False
+Restaurant,restaurant,das,False,False,Restaurants,False,Restaurant,das,restaurant,A1,Restaurants,,1802,1810,True,das,True,False
+Rezeption,rezeption,die,False,False,Rezeptionen,False,Rezeption,die,reception,A1,Rezeptionen,,4670,11127,True,die,True,False
+S-Bahn,s-bahn,die,False,False,S-Bahnen,False,,,,,,,,,False,die,True,False
+Saft,saft,der,False,False,Säfte,False,,,,,,,,,False,der,True,False
+Salat,salat,der,False,False,Salate,False,,,,,,,,,False,der,True,False
+Salz,salz,das,False,False,Salze,False,Salz,das,salt,A1,Salze,,2608,4452,True,das,True,False
+Schalter,schalter,der,False,False,Schalter,False,,,,,,,,,False,der,True,False
+Schild,schild,der/das,True,False,Schilde; Schilder,False,Schild,der,"sign, shield, tag",A1,Schilde,,3366,3311,True,das,True,True
+Schinken,schinken,der,False,False,Schinken,False,,,,,,,,,False,der,True,False
+Schluss,schluss,der,False,False,Schlüsse,False,Schluss,der,"end, conclusion",A1,Schlüsse,,1030,889,True,der,True,False
+Schlüssel,schluessel,der,False,False,Schlüssel,False,Schlüssel,der,key,A1,Schlüssel,,2197,785,True,der,True,False
+Schrank,schrank,der,False,False,Schränke,False,Schrank,der,"cabinet, wardrobe",A1,Schränke,,3247,2746,True,der,True,False
+Schuh,schuh,der,False,False,Schuhe,False,Schuh,der,shoe,A1,Schuhe,,1678,4183,True,der,True,False
+Schule,schule,die,False,False,Schulen,False,Schule,die,school,A1,Schulen,,359,559,True,die,True,False
+Schwester,schwester,die,False,False,Schwestern,False,Schwester,die,sister,A1,Schwestern,,974,432,True,die,True,False
+Schwimmbad,schwimmbad,das,False,False,Schwimmbäder,False,,,,,,,,,False,das,True,False
+Schüler,schueler,der,False,False,Schüler,False,Schüler,der,"pupil, student (USA)",A1,Schüler,,556,2250,True,der,True,False
+See,see,der/die,True,False,Seen,False,See,der,lake; sea,A1,Seen,,1317,1597,True,der,True,False
+Sehenswürdigkeit,sehenswuerdigkeit,die,False,False,Sehenswürdigkeiten,False,,,,,,,,,False,die,True,False
+Sofa,sofa,das,False,False,Sofas,False,Sofa,das,"sofa, couch",A1,Sofas,,3572,4838,True,das,True,False
+Sohn,sohn,der,False,False,Söhne,False,Sohn,der,son,A1,Söhne,,596,311,True,der,True,False
+Sonne,sonne,die,False,False,Sonnen,False,Sonne,die,sun,A1,Sonnen,,864,1218,True,die,True,False
+Speisekarte,speisekarte,die,False,False,Speisekarten,False,,,,,,,,,False,die,True,False
+Sport,sport,der,False,False,Sporte,False,Sport,der,sport,A1,Sporte,,945,3251,True,der,True,False
+Sprache,sprache,die,False,False,Sprachen,False,Sprache,die,language,A1,Sprachen,,421,1979,True,die,True,False
+Stadt,stadt,die,False,False,Städte,False,Stadt,die,"city, town",A1,Städte,,204,369,True,die,True,False
+Stelle,stelle,die,False,False,Stellen,False,Stelle,die,place,A1,Stellen,,344,701,True,die,True,False
+Stock,stock,der,False,False,Stöcke; Stöcker,False,Stock,der,"stick, floor",A1,Stöcke,,2273,2088,True,der,True,False
+Straße,strasse,die,False,False,Straßen,False,Straße,die,street,A1,Straßen,,391,732,True,die,True,False
+Straßenbahn,strassenbahn,die,False,False,Straßenbahnen,False,,,,,,,,,False,die,True,False
+Student,student,der,False,False,Studenten,False,Student,der,student,A1,Studenten,,1017,7517,True,der,True,False
+Studium,studium,das,False,False,Studien,False,Studium,das,"study, studies",A1,Studien,,1398,5821,True,das,True,False
+Stunde,stunde,die,False,False,Stunden,False,Stunde,die,hour,A1,Stunden,,276,650,True,die,True,False
+Tasche,tasche,die,False,False,Taschen,False,Tasche,die,"pocket, bag",A1,Taschen,,1804,1127,True,die,True,False
+Taxi,taxi,der/das,True,False,Taxis,False,Taxi,das,taxi,A1,Taxis,,2999,1595,True,das,True,False
+Tee,tee,der/das,True,False,Tees,False,Tee,der,tea,A1,Tees,,2617,1306,True,der,True,False
+Teil,teil,der/das,True,False,Teile,False,Teil,das,part,A1,Teile,,198,576,True,der,True,True
+Telefon,telefon,das,False,False,Telefone,False,Telefon,das,telephone,A1,Telefone,,1595,633,True,das,True,False
+Termin,termin,der,False,False,Termine,False,Termin,der,"appointment, date",A1,Termine,,2213,1935,True,der,True,False
+Test,test,der,False,False,Tests; Teste,False,Test,der,test,A1,Tests,,1770,1961,True,der,True,False
+Text,text,der,False,False,Texte,False,Text,der,text,A1,Texte,,473,3258,True,der,True,False
+Thema,thema,das,False,False,Themen; Themata,False,Thema,das,"subject, topic, theme",A1,Themaen,,298,1731,True,das,True,False
+Ticket,ticket,das,False,False,Tickets,False,Ticket,das,ticket,A1,Tickets,,4769,5085,True,das,True,False
+Tisch,tisch,der,False,False,Tische,False,Tisch,der,table,A1,Tische,,529,926,True,der,True,False
+Tochter,tochter,die,False,False,Töchter,False,Tochter,die,daughter,A1,Töchter,,694,429,True,die,True,False
+Toilette,toilette,die,False,False,Toiletten,False,Toilette,die,toilet,A1,Toiletten,,3477,2139,True,die,True,False
+Tomate,tomate,die,False,False,Tomaten,False,,,,,,,,,False,die,True,False
+Treppe,treppe,die,False,False,Treppen,False,Treppe,die,stairs,A1,Treppen,,1950,2672,True,die,True,False
+Uhr,uhr,die,False,False,Uhren,False,Uhr,die,"clock, watch, o’clock",A1,Uhren,,348,368,True,die,True,False
+Unterricht,unterricht,der,False,False,Unterrichte,False,Unterricht,der,"instruction, classes",A1,Unterrichte,,1823,2944,True,der,True,False
+Unterschrift,unterschrift,die,False,False,Unterschriften,False,Unterschrift,die,signature,A1,Unterschriften,,3825,4415,True,die,True,False
+Urlaub,urlaub,der,False,False,Urlaube,False,Urlaub,der,vacation,A1,Urlaube,,1570,1735,True,der,True,False
+Vater,vater,der,False,False,Väter,False,Vater,der,father,A1,Väter,,232,178,True,der,True,False
+Verein,verein,der,False,False,Vereine,False,Verein,der,"association, club",A1,Vereine,,899,10932,True,der,True,False
+Verkäufer,verkaeufer,der,False,False,Verkäufer,False,Verkäufer,der,"salesman, seller",A1,Verkäufer,,2374,7435,True,der,True,False
+Vermieter,vermieter,der,False,False,Vermieter,False,,,,,,,,,False,der,True,False
+Verwandte,verwandte,die,False,True,,False,Verwandte,die,relative,A1,,,2849,6137,True,der,True,True
+Vorname,vorname,der,False,False,Vornamen,False,Vorname,der,first name,A1,Vornamen,,3056,8371,True,der,True,False
+Vorsicht,vorsicht,die,False,False,,False,Vorsicht,die,caution,A1,—,,3443,1107,True,die,True,False
+Vorwahl,vorwahl,die,False,False,Vorwahlen,False,,,,,,,,,False,die,True,False
+Wasser,wasser,das,False,False,Wasser; Wässer,False,Wasser,das,water,A1,-,,245,491,True,das,True,False
+Wein,wein,der,False,False,Weine,False,Wein,der,wine,A1,Weine,,1736,1248,True,der,True,False
+Welt,welt,die,False,False,Welten,False,Welt,die,world,A1,Welten,,164,270,True,die,True,False
+Wetter,wetter,der/das,True,False,Wetter,False,Wetter,das,weather,A1,Wetter,,1881,2508,True,das,True,False
+Wiederhören,wiederhoeren,das,False,False,,False,,,,,,,,,False,das,True,False
+Wiedersehen,wiedersehen,das,False,False,Wiedersehen,False,,,,,,,,,False,das,True,False
+Wind,wind,der,False,False,Winde,False,Wind,der,wind,A1,Winde,,1124,1599,True,der,True,False
+Wohnung,wohnung,die,False,False,Wohnungen,False,Wohnung,die,"apartment, flat",A1,Wohnungen,,501,808,True,die,True,False
+Wort,wort,das,False,False,Wörter; Worte,False,Wort,das,word,A1,Wörter,,194,561,True,das,True,False
+Zeit,zeit,die,False,False,Zeiten,False,Zeit,die,time,A1,Zeiten,,96,137,True,die,True,False
+Zeitung,zeitung,die,False,False,Zeitungen,False,Zeitung,die,newspaper,A1,Zeitungen,,670,1587,True,die,True,False
+Zigarette,zigarette,die,False,False,Zigaretten,False,Zigarette,die,cigarette,A1,Zigaretten,,1816,3209,True,die,True,False
+Zimmer,zimmer,das,False,False,Zimmer,False,Zimmer,das,room,A1,Zimmer,,665,513,True,das,True,False
+Zoll,zoll,der/das,True,False,Zölle; Zoll,False,,,,,,,,,False,der,True,False
+Zug,zug,der,False,False,Züge,False,Zug,der,train,A1,Züge,,675,1072,True,der,True,False
+Öl,oel,das,False,False,Öle,False,Öl,das,oil,A2,Öle,,2135,3904,True,das,True,False
